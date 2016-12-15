@@ -6,3 +6,4 @@
   1. It keeps the majority of Casa behind their firewall, exposing only one or two ports.
   1. It allows outside services to connect to the home system, ie mobile clients.
 
+What other security related items should we be concerned with?
